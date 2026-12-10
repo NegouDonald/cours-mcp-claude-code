@@ -98,7 +98,7 @@ cours-mcp-claude-code/
 
 ## Versions vérifiées
 
-Tout le code a été exécuté et testé en décembre 2026 avec :
+décembre 2026 avec :
 
 | Composant | Version |
 |---|---|
@@ -107,15 +107,5 @@ Tout le code a été exécuté et testé en décembre 2026 avec :
 | `@playwright/mcp` | 0.0.86 (25 outils) |
 
 Les SDK évoluent. Après une mise à jour, relance `outils/tester-le-cours.sh` : la CI le fait aussi chaque lundi. Pour le comportement de Claude Code, la référence reste la documentation officielle : <https://code.claude.com/docs/en/mcp>.
-
-## Publier ce dépôt sur GitHub
-
-```bash
-cd cours-mcp-claude-code
-git init -b main
-git add .
-git commit -m "Cours de référence MCP pour Claude Code"
-gh repo create cours-mcp-claude-code --private --source . --push
-```
-
-Les tests tournent alors à chaque push (onglet *Actions* du dépôt).
+ 
+#Negou Donald  Tamegue 5GI 
