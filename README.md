@@ -108,4 +108,4 @@ décembre 2026 avec :
 
 Les SDK évoluent. Après une mise à jour, relance `outils/tester-le-cours.sh` : la CI le fait aussi chaque lundi. Pour le comportement de Claude Code, la référence reste la documentation officielle : <https://code.claude.com/docs/en/mcp>.
  
-#Negou Donald  Tamegue 5GI 
+## Negou Donald  Tamegue 5GI 
