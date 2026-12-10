@@ -1,0 +1,29 @@
+name: Tests du cours
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # Chaque lundi : détecte une rupture causée par une nouvelle version du SDK MCP.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+        node: ["20", "22"]
+    name: Python ${{ matrix.python }} / Node ${{ matrix.node }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Modèles, exemples et vérificateur
+        run: outils/tester-le-cours.sh

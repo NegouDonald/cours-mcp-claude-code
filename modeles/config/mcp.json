@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "mon-serveur": {
+      "command": "${CLAUDE_PROJECT_DIR:-.}/mcp-servers/mon-serveur/.venv/bin/python",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/mcp-servers/mon-serveur/server.py"]
+    },
+    "mon-api": {
+      "command": "${CLAUDE_PROJECT_DIR:-.}/mcp-servers/mon-api/.venv/bin/python",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/mcp-servers/mon-api/server.py"],
+      "env": {
+        "MON_API_CLE": "${MON_API_CLE}"
+      },
+      "timeout": 20000
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.86",
+        "--isolated",
+        "--allowed-origins",
+        "http://localhost:3000;http://localhost:8080"
+      ]
+    },
+    "claude-code-docs": {
+      "type": "http",
+      "url": "https://code.claude.com/docs/mcp"
+    },
+    "service-distant": {
+      "type": "http",
+      "url": "https://mcp.exemple.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SERVICE_TOKEN}"
+      }
+    }
+  }
+}

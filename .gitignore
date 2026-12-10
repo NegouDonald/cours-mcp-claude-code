@@ -1,0 +1,13 @@
+# Environnements et fichiers générés
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+
+# Captures de Playwright MCP
+.playwright-mcp/
+
+# Réglages personnels de Claude Code
+.claude/settings.local.json

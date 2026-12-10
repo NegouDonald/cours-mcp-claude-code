@@ -1,0 +1,25 @@
+{
+  "name": "modele-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serveur MCP local en TypeScript (SDK v2), modèle du cours MCP pour Claude Code",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "tsc && node --test dist/serveur.test.js",
+    "essai": "node dist/essai.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^7.0.0"
+  }
+}
